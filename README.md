@@ -48,6 +48,19 @@ Plataforma web del club de robótica que reúne información sobre sus integrant
 ### [ECOWALL-E](https://github.com/Angelescamilla26/ECOWALL-E)
 Proyecto de educación ambiental orientado a promover el reciclaje y la conciencia ecológica mediante una propuesta interactiva construida a partir de materiales reutilizados.
 
+## Estadísticas de GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Angelescamilla26&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=transparent" alt="Estadísticas generales de GitHub de Ángel Escamilla" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angelescamilla26&layout=compact&hide_border=true&theme=transparent" alt="Lenguajes más utilizados en los repositorios de Ángel Escamilla" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Angelescamilla26&hide_border=true&theme=transparent" alt="Racha de contribuciones de GitHub de Ángel Escamilla" />
+</p>
+
+*Las estadísticas se generan automáticamente a partir de la actividad y los repositorios públicos de GitHub. Los resultados pueden variar según la disponibilidad de los servicios externos.*
+
 ## Participación y competencias
 
 He participado en competencias de robótica y tecnología en categorías como Mini Sumo RC y F1 Racing. Estas experiencias han fortalecido mis habilidades de diseño, programación, trabajo en equipo y resolución de problemas.
