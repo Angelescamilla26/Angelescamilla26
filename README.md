@@ -1,43 +1,61 @@
-# ¡Qué onda! Soy Ángel Escamilla 👋
+# Ángel Escamilla
 
 **Estudiante de Ingeniería Mecatrónica | Desarrollo de software | Robótica y automatización**
 
-Me interesa crear soluciones tecnológicas que conecten el mundo del software con la electrónica. Disfruto diseñar, programar y construir proyectos, así como trabajar en equipo y compartir conocimientos.
+Soy estudiante de Ingeniería Mecatrónica en la Universidad Politécnica de Pénjamo. Me enfoco en el desarrollo de soluciones tecnológicas que integran programación, electrónica y sistemas embebidos.
 
-## 🚀 Sobre mí
+Tengo interés en el diseño y desarrollo de proyectos tecnológicos, la resolución de problemas y la colaboración en equipos multidisciplinarios. He participado en iniciativas de robótica, actividades de formación y competencias tecnológicas.
 
-- 🎓 Estudiante de Ingeniería Mecatrónica en la Universidad Politécnica de Pénjamo.
-- 🤖 Experiencia en proyectos de robótica, sistemas embebidos y vehículos eléctricos.
-- 💻 Interés en desarrollo web, programación, visión artificial y automatización.
-- 🧩 Me gusta aprender mediante proyectos y resolver problemas técnicos.
-- 🤝 Experiencia coordinando equipos y participando en actividades y competencias de robótica.
+## Perfil profesional
 
-## 🛠️ Tecnologías e intereses
+- Formación en Ingeniería Mecatrónica y base técnica en soporte y mantenimiento de equipo de cómputo.
+- Experiencia práctica en proyectos de robótica, electrónica y vehículos eléctricos.
+- Interés en desarrollo web, automatización, visión artificial y sistemas autónomos.
+- Participación en coordinación de equipos y actividades de clubes de robótica.
+- Enfoque en el aprendizaje continuo y la aplicación práctica de conocimientos.
 
-- **Programación:** C/C++, JavaScript, PHP.
-- **Desarrollo web:** HTML, CSS, Laravel.
-- **Electrónica y sistemas embebidos:** Arduino, ESP32, sensores, control de motores y diseño de PCB.
-- **Herramientas:** Git, GitHub, MySQL.
+## Tecnologías y herramientas
 
-## 📌 Proyectos destacados
+**Lenguajes de programación**
+- C/C++
+- JavaScript
+- PHP
 
-### ⚡ [Photonix 7](https://github.com/Angelescamilla26/Photonix7)
-Proyecto universitario de desarrollo de un vehículo eléctrico monoplaza de tres ruedas. Participación en el área de diseño electrónico.
+**Desarrollo web**
+- HTML5
+- CSS3
+- Laravel
 
-### 🤖 [RoboStones](https://github.com/Angelescamilla26/Robostones)
-Plataforma del club de robótica para presentar integrantes, actividades y proyectos como robots seguidores de línea y Skill Drive.
+**Electrónica y sistemas embebidos**
+- Arduino
+- ESP32
+- Sensores y actuadores
+- Control de motores
+- Diseño de circuitos impresos (PCB)
 
-### ♻️ [ECOWALL-E](https://github.com/Angelescamilla26/ECOWALL-E)
-Proyecto de educación ambiental que utiliza un robot elaborado con cartón reciclado para promover el reciclaje y la conciencia ecológica.
+**Herramientas y bases de datos**
+- Git y GitHub
+- MySQL
 
-## 🏆 Experiencia en competencias
+## Proyectos destacados
 
-He participado en competencias de robótica y tecnología, obteniendo reconocimientos en categorías como Mini Sumo RC y F1 Racing.
+### [Photonix 7](https://github.com/Angelescamilla26/Photonix7)
+Proyecto universitario enfocado en el diseño y desarrollo de un vehículo eléctrico monoplaza de tres ruedas. Participación en el área de diseño electrónico y en la integración de soluciones para el vehículo.
 
-## 📫 Conecta conmigo
+### [RoboStones](https://github.com/Angelescamilla26/Robostones)
+Plataforma web del club de robótica que reúne información sobre sus integrantes, actividades y proyectos. Incluye secciones dedicadas a desarrollos como un robot seguidor de línea y Skill Drive.
 
-- **GitHub:** [@Angelescamilla26](https://github.com/Angelescamilla26)
+### [ECOWALL-E](https://github.com/Angelescamilla26/ECOWALL-E)
+Proyecto de educación ambiental orientado a promover el reciclaje y la conciencia ecológica mediante una propuesta interactiva construida a partir de materiales reutilizados.
+
+## Participación y competencias
+
+He participado en competencias de robótica y tecnología en categorías como Mini Sumo RC y F1 Racing. Estas experiencias han fortalecido mis habilidades de diseño, programación, trabajo en equipo y resolución de problemas.
+
+## Contacto
+
+- **GitHub:** [github.com/Angelescamilla26](https://github.com/Angelescamilla26)
 
 ---
 
-*Siempre aprendiendo, construyendo y llevando las ideas a la práctica.* 
+Estoy interesado en colaborar en proyectos relacionados con ingeniería, desarrollo de software, robótica y automatización.
